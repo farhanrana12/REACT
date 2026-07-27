@@ -30,7 +30,7 @@ export default function VipPromo() {
       
       {/* Header */}
       <h1 className="text-3xl sm:text-5xl font-extrabold text-gray-200">
-        JOIN <span className="text-pink-600">00,000</span> OTHERS
+        Cancel<span className="text-pink-600">00,000</span> OTHERS
       </h1>
       <h1 className="text-3xl sm:text-5xl font-extrabold text-gray-200">
         ON NO HESI VIP
